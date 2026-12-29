@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Seo } from "../lib/Seo";
 import { profile } from "../data/profile";
-import { TitleBlock } from "../components/TitleBlock";
+// import { TitleBlock } from "../components/TitleBlock";
 import { CrosshairMarks } from "../components/CrosshairMarks";
 import { RoutingDiagram } from "../components/RoutingDiagram";
 import { SheetHeading } from "../components/SheetHeading";
@@ -31,9 +31,10 @@ export default function Home() {
                 transition={{ duration: 0.5, ease: "easeOut" }}
                 className="max-w-3xl text-4xl font-semibold leading-[1.08] sm:text-6xl"
               >
-                {profile.name}, backend engineer.
+                {profile.name}
                 <br />
-                <span className="gradient-text">Java &amp; Spring Boot.</span>
+                {/* <span className="gradient-text">Computer engineer &amp; Backend Developer.</span> */}
+                <span className="gradient-text">Computer engineer</span>
               </motion.h1>
 
               <motion.p
@@ -62,7 +63,10 @@ export default function Home() {
                 <Link
                   to="/contact"
                   className="rounded-sm border px-4 py-2.5 font-mono text-xs uppercase tracking-wider"
-                  style={{ borderColor: "var(--surface-line)", color: "var(--ink-soft)" }}
+                  style={{
+                    borderColor: "var(--surface-line)",
+                    color: "var(--ink-soft)",
+                  }}
                 >
                   Get in touch
                 </Link>
@@ -78,7 +82,7 @@ export default function Home() {
               <PhotoFigure
                 src={profile.photoUrl}
                 alt={`Portrait of ${profile.name}`}
-                figureLabel="Fig. 01 — Subject"
+                figureLabel="Fig. 01"
                 caption="R. Pandit"
                 className="w-[200px] sm:w-[220px]"
               />
@@ -90,11 +94,11 @@ export default function Home() {
           </div>
         </div>
 
-        <TitleBlock
-          drawing="Ravi Pandit — Portfolio"
+        {/* <TitleBlock
+          drawing="Portfolio"
           sheet="00/04"
           extra={[{ label: "Based in", value: "Biratnagar, NP" }]}
-        />
+        /> */}
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
@@ -111,10 +115,17 @@ export default function Home() {
               className="group sheet-surface p-5 transition-colors hover:border-[var(--accent)]"
             >
               <div className="flex items-center justify-between">
-                <span className="draft-label" style={{ color: "var(--accent)" }}>
+                <span
+                  className="draft-label"
+                  style={{ color: "var(--accent)" }}
+                >
                   {p.code}
                 </span>
-                <span aria-hidden="true" className="font-mono text-sm transition-transform group-hover:translate-x-1" style={{ color: "var(--ink-faint)" }}>
+                <span
+                  aria-hidden="true"
+                  className="font-mono text-sm transition-transform group-hover:translate-x-1"
+                  style={{ color: "var(--ink-faint)" }}
+                >
                   →
                 </span>
               </div>

@@ -1,6 +1,6 @@
 import { Seo } from "../lib/Seo";
 import { SheetHeading } from "../components/SheetHeading";
-import { TitleBlock } from "../components/TitleBlock";
+// import { TitleBlock } from "../components/TitleBlock";
 import { profile } from "../data/profile";
 
 const CHANNELS = [
@@ -40,12 +40,11 @@ export default function Contact() {
       </div>
 
       <p className="mt-8 max-w-xl text-sm" style={{ color: "var(--ink-soft)" }}>
-        Currently working remotely as a Junior Java Developer for a team based in Darwin,
-        Australia. Open to hearing about backend-focused roles and collaborations — email is the
+        Currently working remotely on contract basis. Open to hearing about backend-focused roles and collaborations — email is the
         most reliable way to reach me.
       </p>
 
-      <TitleBlock drawing="Contact" sheet="04/04" className="mt-14" />
+      {/* <TitleBlock drawing="Contact" sheet="04/04" className="mt-14" /> */}
     </div>
   );
 }

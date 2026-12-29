@@ -12,8 +12,8 @@ export type ExperienceEntry = {
 export const experience: ExperienceEntry[] = [
   {
     id: "restobrain-junior",
-    title: "Junior Java Developer",
-    org: "Restobrain",
+    title: "Java Developer",
+    org: "Restobrain.ai pty ltd",
     location: "Darwin, Australia — Remote",
     start: "Nov 2025",
     end: "Present",
@@ -28,7 +28,7 @@ export const experience: ExperienceEntry[] = [
   {
     id: "restobrain-intern",
     title: "Java Intern",
-    org: "Restobrain",
+    org: "Restobrain.ai pty ltd",
     location: "Darwin, Australia — Remote",
     start: "Sep 2025",
     end: "Nov 2025",

@@ -29,10 +29,6 @@ export function PhotoFigure({ src, alt, figureLabel = "Fig. 01", caption = "R. P
               <circle cx="12" cy="8" r="3.4" stroke="currentColor" strokeWidth="1.3" />
               <path d="M4.5 20c1.6-4 4.2-6 7.5-6s5.9 2 7.5 6" stroke="currentColor" strokeWidth="1.3" />
             </svg>
-            <p className="draft-label !text-[0.62rem]" style={{ color: "var(--ink-faint)" }}>
-              Photo pending — place file at<br />
-              <span style={{ color: "var(--accent)" }}>public{src}</span>
-            </p>
           </div>
         )}
       </div>
