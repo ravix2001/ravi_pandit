@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Seo } from "../lib/Seo";
 import { SheetHeading } from "../components/SheetHeading";
-import { TitleBlock } from "../components/TitleBlock";
+// import { TitleBlock } from "../components/TitleBlock";
 import { projects } from "../data/projects";
 
 export default function Projects() {
@@ -57,7 +57,7 @@ export default function Projects() {
         ))}
       </div>
 
-      <TitleBlock drawing="Projects — Index" sheet="03/04" className="mt-14" />
+      {/* <TitleBlock drawing="Projects — Index" sheet="03/04" className="mt-14" /> */}
     </div>
   );
 }

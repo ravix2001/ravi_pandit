@@ -1,6 +1,6 @@
 import { Seo } from "../lib/Seo";
 import { SheetHeading } from "../components/SheetHeading";
-import { TitleBlock } from "../components/TitleBlock";
+// import { TitleBlock } from "../components/TitleBlock";
 import { experience } from "../data/experience";
 import { education } from "../data/education";
 
@@ -13,7 +13,7 @@ export default function Experience() {
         path="/experience"
       />
 
-      <SheetHeading code="SHEET 02" title="Experience" description="Work history, measured start to end." />
+      <SheetHeading code="SHEET 02" title="Experience" description="Work history" />
 
       <ol className="relative border-l pl-6" style={{ borderColor: "var(--surface-line)" }}>
         {experience.map((item) => (
@@ -70,7 +70,7 @@ export default function Experience() {
         </ol>
       </div>
 
-      <TitleBlock drawing="Experience" sheet="02/04" className="mt-14" />
+      {/* <TitleBlock drawing="Experience" sheet="02/04" className="mt-14" /> */}
     </div>
   );
 }

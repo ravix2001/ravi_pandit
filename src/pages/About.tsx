@@ -1,6 +1,6 @@
 import { Seo } from "../lib/Seo";
 import { SheetHeading } from "../components/SheetHeading";
-import { TitleBlock } from "../components/TitleBlock";
+// import { TitleBlock } from "../components/TitleBlock";
 import { skillGroups } from "../data/skills";
 
 export default function About() {
@@ -28,15 +28,11 @@ export default function About() {
             JSON — I think about what happens to the request before it gets there (auth, routing)
             and after it leaves (caching, persistence, what happens under concurrent load). Four
             years of engineering coursework taught me to reason about a system end to end; a year
-            of production Java work at Restobrain has been about doing that under real traffic,
+            of production work has been about doing that under real traffic,
             with real consequences for getting an index or a cache invalidation wrong.
           </p>
           <p>
-            Outside the day job, I've used the same instincts on smaller, self-directed projects —
-            an image-captioning pipeline chaining two separate models, a browser extension doing
-            live sentiment classification on scraped review text. Different domain, same habit:
-            break the system into layers, and be deliberate about what each layer is responsible
-            for.
+            My journey has also involved exploring different areas of software development through academic and personal projects. From building AI-powered content generation and sentiment analysis systems during my undergraduate studies to developing Nexus AI, an AI integration platform, I've enjoyed working across different layers of the stack. My interests currently lie at the intersection of backend engineering and artificial intelligence, particularly integrating AI capabilities into practical applications through well-designed APIs, services, and interfaces.
           </p>
         </div>
 
@@ -76,7 +72,7 @@ export default function About() {
         </div>
       </div>
 
-      <TitleBlock drawing="About" sheet="01/04" className="mt-14" />
+      {/* <TitleBlock drawing="About" sheet="01/04" className="mt-14" /> */}
     </div>
   );
 }

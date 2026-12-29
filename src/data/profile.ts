@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Ravi Pandit",
+  name: "Er. Ravi Pandit",
   role: "Backend Java Developer",
   location: "Biratnagar, Morang, Nepal",
   pitch:

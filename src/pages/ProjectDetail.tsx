@@ -1,6 +1,6 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import { Seo } from "../lib/Seo";
-import { TitleBlock } from "../components/TitleBlock";
+// import { TitleBlock } from "../components/TitleBlock";
 import { projects } from "../data/projects";
 
 function Block({ label, children }: { label: string; children: React.ReactNode }) {
@@ -117,12 +117,12 @@ export default function ProjectDetail() {
         </Block>
       </div>
 
-      <TitleBlock
+      {/* <TitleBlock
         drawing={project.name}
         sheet={project.code}
         className="mt-10"
         extra={[{ label: "Next", value: next.name }]}
-      />
+      /> */}
 
       <Link
         to={`/projects/${next.slug}`}

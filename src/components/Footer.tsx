@@ -15,7 +15,9 @@ export function Footer() {
               className="mt-2 max-w-sm text-sm"
               style={{ color: "var(--ink-soft)" }}
             >
-              {profile.name} — {profile.role}. {profile.location}.
+              {profile.name} — {profile.role}. 
+              <br />
+              {profile.location}.
             </p>
           </div>
           <div className="flex flex-col gap-1.5 font-mono text-xs tracking-wide sm:items-end">

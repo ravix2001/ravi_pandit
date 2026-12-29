@@ -1,5 +1,5 @@
 {
-  "name": "Ravi Pandit — Backend Java Developer",
+  "name": "Er. Ravi Pandit — Backend Java Developer",
   "short_name": "R. Pandit",
   "icons": [
     { "src": "/favicon-16.png", "sizes": "16x16", "type": "image/png" },
@@ -7,8 +7,8 @@
     { "src": "/favicon-96.png", "sizes": "96x96", "type": "image/png" },
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
   ],
-  "theme_color": "#0D2846",
-  "background_color": "#0D2846",
+  "theme_color": "#0A1424",
+  "background_color": "#0A1424",
   "display": "standalone",
   "start_url": "/"
 }
