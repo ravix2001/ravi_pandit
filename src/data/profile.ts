@@ -7,8 +7,8 @@ export const profile = {
   email: "contact@ravi-pandit.com.np",
   github: "https://github.com/ravix2001",
   githubHandle: "ravix2001",
-  linkedin: "https://linkedin.com/in/ravipandit2001",
-  linkedinHandle: "ravipandit2001",
+  linkedin: "https://linkedin.com/in/ravix2001",
+  linkedinHandle: "ravix2001",
   resumeUrl: "/Ravi_Pandit.pdf",
   photoUrl: "/ravi-pandit.png",
 };
